@@ -1,0 +1,38 @@
+.symbol-field {
+  position: relative;
+  min-width: 8rem;
+}
+
+.symbol-field__input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.symbol-field__list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 20;
+  margin: 0;
+  padding: 4px 0;
+  max-height: 240px;
+  overflow-y: auto;
+  list-style: none;
+  border-radius: 6px;
+  border: 1px solid #2b2b43;
+  background: #1e222d;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.symbol-field__item {
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  color: #d1d4dc;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.symbol-field__item:hover {
+  background: #2b2b43;
+}
